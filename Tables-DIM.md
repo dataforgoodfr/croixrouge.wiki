@@ -1,6 +1,7 @@
 Les tables DIM sont des tables de correspondances : 
 
 - DIM_FOUR 
+
 Correspondance des enseignes
 
 Colonne | Valeur

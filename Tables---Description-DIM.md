@@ -20,6 +20,8 @@ ACH CRF N|Achats CRf national
 ACHAT MAG|Achats CRF en magasin
 AIDE ADM T|Aide collectivités locales ou territoriales
 
+- **DIM_LIG_ART** : ? 
+
 CD_LIG_ART|LB_LIG_ART
 ---------|--------
 ALI|Alimentaire

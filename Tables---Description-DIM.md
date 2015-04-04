@@ -29,4 +29,12 @@ CHK|Chèque
 LOG|Logistique
 NAL|Non alimentaire
 
- 
+- **DIM_FAM_ART** : Famille de produits distribués 
+
+CD_FAM_ART|LB_FAM_ART
+---------|----------
+ALC|Alcool
+BIR|Biere
+BON|Bon d'achat Crf
+CAF|Cafe
+CAH|Cahiers & feuilles

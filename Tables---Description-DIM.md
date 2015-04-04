@@ -1,6 +1,6 @@
 Les tables DIM sont des tables de correspondances : 
 
-- DIM_FOUR : Nom et caractéristiques enseignes
+- **DIM_FOUR** : Nom et caractéristiques enseignes
 
 Colonne | Valeur
 ------- | -------
@@ -10,7 +10,7 @@ CD_TYP_FOUR | N/A
 CD_GRP_FOUR | N/A
 CD_ENS_FOUR | N/A
 
-- DIM_ORI_RECPT : Correspondance des sources d'approvisionnement (Europe, Collectivités, Achats magasins etc..)
+- **DIM_ORI_RECPT** : Correspondance des sources d'approvisionnement (Europe, Collectivités, Achats magasins etc..)
 
 CD_ORI_RECPT|LB_ORI_RECPT
 -----------|-------------
@@ -19,6 +19,12 @@ ACH CRF L|Achats CRF local
 ACH CRF N|Achats CRf national
 ACHAT MAG|Achats CRF en magasin
 AIDE ADM T|Aide collectivités locales ou territoriales
-etc..
+
+CD_LIG_ART|LB_LIG_ART
+---------|--------
+ALI|Alimentaire
+CHK|Chèque
+LOG|Logistique
+NAL|Non alimentaire
 
  

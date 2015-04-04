@@ -4,7 +4,7 @@ Les fichiers sont réparties suivant quatre préfixes :
 
 - ART
 - BEN
-- [DIM]() : table de correspondances
+- [DIM](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM) : table de correspondances
 - STO
 
 

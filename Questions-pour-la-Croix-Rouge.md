@@ -8,3 +8,10 @@ Questions en amont de la rencontre du 9 avril :
 ``
 - Disposez vous d'informations sur les produits périmés ? 
 - Disposez vous de données sur les donations par bénéficiaire (panier de produits donnés, identifiant unique par famille / bénéficiaire etc..) ? 
+- Il semble qu'il y ait une anomalie pour certains produits (quantité et poids) entre 2011 et 2012 : 
+
+POIDS_NET|QTE_NETTE|LB_U2A
+---------|---------|-------
+1.798820e+14|2.430840e+14|Centre distribution Pont de Vaux Semoules
+5.490530e+13|1.830180e+14|Centre distribution de Lyon Traiteur
+9.841420e+13|1.230180e+14|Centre de distribution de Limoux

@@ -12,6 +12,8 @@ Questions en amont de la rencontre du 9 avril :
 
 - Que signifie la table _BEN_CHARGES_REVENU_ ? S'agit il des charges / aides par postes de personnes travaillant dans les centres de la Croix Rouge ? 
 
+- A quoi correspondent les colonnes Fréquences (_DIS_FREQUENCE_) ? 
+
 ### Informations supplémentaires
 
 - Disposez vous d'informations sur les produits périmés ? 

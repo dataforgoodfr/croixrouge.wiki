@@ -38,3 +38,6 @@ ID_MOIS|CD_U2A|QTE_NETTE_TOTALE|POIDS_NETTE_TOTALE|QTE_NETTE_PEAD|POIDS_NETTE_PE
 - Pourquoi la table _ART_DIS_FAMILLE_ n'a t elle pas de données avant 201412 ? 
 
 ## Métier
+
+- Qu'est ce qui pourrait être optimisé ? 
+- Comment les magasins réalisent ils leurs besoins d'approvisionnement ? 

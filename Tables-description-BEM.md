@@ -1,4 +1,4 @@
-* BEN_CHARGES_POSTE
+* **BEN_CHARGES_POSTE**
 Pour chaque mois et pour chaque centre de distribution, liste le nombre de postes par type de revenu / aides. 
 
 row|ID_MOIS|CD_U2A|CD_REVENU|NB

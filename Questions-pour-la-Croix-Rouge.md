@@ -27,6 +27,12 @@ POIDS_NET|QTE_NETTE|LB_U2A
 5.490530e+13|1.830180e+14|Centre distribution de Lyon Traiteur
 9.841420e+13|1.230180e+14|Centre de distribution de Limoux
 
+> La table [ART_TONNAGE]() liste le poids total du stock par mois et par entrepôt. Pour ``CD_U2A = 'U7902'`` AND ``ID_MOIS = '201111'``on obtient par exemple : 
+
+row|ID_MOIS|CD_U2A|QTE_NETTE_TOTALE|POIDS_NETTE_TOTALE|QTE_NETTE_PEAD|POIDS_NETTE_PEAD
+--|--|--|--|--|--|--
+0|201111|U7902|373|187.7|184|144.16
+
 - Pourquoi la table _ART_DIS_FAMILLE_ n'a t elle pas de données avant 201412 ? 
 
 ## Métier

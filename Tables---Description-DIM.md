@@ -49,3 +49,12 @@ BIR|Biere
 BON|Bon d'achat Crf
 CAF|Cafe
 CAH|Cahiers & feuilles
+
+- **DIM_REVENUE** : Correspondance des aides perçues ou des types de paiements reçus ? 
+
+row|CD_REVENU|LB_REVENU
+---|---|----|----
+1|1|Salaire
+2|2|ASSEDIC
+3|3|Allocations familiales 
+

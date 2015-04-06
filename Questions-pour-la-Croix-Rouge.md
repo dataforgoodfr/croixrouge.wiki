@@ -2,14 +2,23 @@ Questions en amont de la rencontre du 9 avril :
 
 ## Données
 
+### Description des tables
+
 - Disposez vous d'une description des tables ? 
-- Disposez vous d'un équivalent de la table STO_FOUR_ORI par jour ? 
 - Que signifie l'identifiant CD_U2A ? 
 
 ``> Il s'agit d'un identifiant d'entrepôt. On peut obtenir le détail des codes d'entrepôts sur la table DIM_U2A
 ``
+
+- Que signifie la table _BEN_CHARGES_REVENU_ ? S'agit il des charges / aides par postes de personnes travaillant dans les centres de la Croix Rouge ? 
+
+### Informations supplémentaires
+
 - Disposez vous d'informations sur les produits périmés ? 
-- Disposez vous de données sur les donations par bénéficiaire (panier de produits donnés, identifiant unique par famille / bénéficiaire etc..) ? 
+- Disposez vous de données sur les transactions (panier de produits donnés, identifiant unique par famille / bénéficiaire etc..) ? 
+
+### Anomalies
+
 - Il semble qu'il y ait une anomalie pour certains produits (quantité et poids) entre 2011 et 2012 : 
 
 POIDS_NET|QTE_NETTE|LB_U2A

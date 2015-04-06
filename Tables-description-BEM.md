@@ -7,5 +7,5 @@ row|ID_MOIS|CD_U2A|CD_REVENU|NB
 1|201309|U5701|1|99
 2|201309|U8205|9|12
 
-La correspondance des ``CD_REVENU``se trouve dans la table [DIM_REVENU](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM)
+La correspondance des ``CD_REVENU``se trouve dans la table [DIM_REVENU](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM#dim_revenu)
 

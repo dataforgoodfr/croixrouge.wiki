@@ -1,5 +1,7 @@
 Questions en amont de la rencontre du 9 avril : 
 
+## Données
+
 - Disposez vous d'une description des tables ? 
 - Disposez vous d'un équivalent de la table STO_FOUR_ORI par jour ? 
 - Que signifie l'identifiant CD_U2A ? 
@@ -15,3 +17,7 @@ POIDS_NET|QTE_NETTE|LB_U2A
 1.798820e+14|2.430840e+14|Centre distribution Pont de Vaux Semoules
 5.490530e+13|1.830180e+14|Centre distribution de Lyon Traiteur
 9.841420e+13|1.230180e+14|Centre de distribution de Limoux
+
+- Pourquoi la table _ART_DIS_FAMILLE_ n'a t elle pas de données avant 201412 ? 
+
+## Métier

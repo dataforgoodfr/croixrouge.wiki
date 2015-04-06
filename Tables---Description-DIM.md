@@ -50,7 +50,8 @@ BON|Bon d'achat Crf
 CAF|Cafe
 CAH|Cahiers & feuilles
 
-- **DIM_REVENUE** : Correspondance des aides perçues ou des types de paiements reçus ? 
+
+- **DIM_REVENU** : Correspondance des aides perçues ou des types de paiements reçus ? 
 
 row|CD_REVENU|LB_REVENU
 ---|---|----|----

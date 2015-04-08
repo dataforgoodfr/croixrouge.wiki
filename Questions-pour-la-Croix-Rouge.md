@@ -65,6 +65,7 @@ Peut on avoir la fonction qui fait le report, pour mieux comprendre la logique m
 
 - Qu'est ce qui pourrait être optimisé ? 
 - Comment les magasins réalisent ils leurs besoins d'approvisionnement ?
+- y a t'il des produits sur lesquels il vaut mieux se focaliser (soit qu'ils sont souvent en rupture, ou qu'il est possible d'en demander plus en avance, ou qu'ils sont vraiment de première nécessité pour les bénéficiaires)
 - comment ça se passe point de vue quota: limite de poids, de tarif?
 - fréquence limite (ou alors c’est l’ouverture de l’entrepos, et dans ce cas, a t’on l’info?)
 - quels régions sont couvertes comme il faut ? (on peut pe le retrouver depuis data => valider qu’il n’y a pas eu de mise en prod progressive… difficile à partir du moment où on voudra faire du voisinage, du coup, en effet, besoin de savoir quelle région 100% valide pour focaliser dessus)

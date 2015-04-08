@@ -9,15 +9,15 @@ Les fichiers sont réparties suivant 5 préfixes :
 - DIS : information sur le nombre et le type de foyers qui a bénéficié de la distribution, par entrepos, par mois
 
 un peu de nomenclature pour comprendre les noms de table
-STO: stock
-DIS: distribution
-ART: article
-FOUR: fournisseur
-BEN: beneficiaire
-ORI: origine
-SS(SUR)_FAM_ART: sous(sur) famille article
-U2A: code des entrepos
-CD: code
-LB: libélé
+* STO: stock
+* DIS: distribution
+* ART: article
+* FOUR: fournisseur
+* BEN: beneficiaire
+* ORI: origine
+* SS(SUR)_FAM_ART: sous(sur) famille article
+* U2A: code des entrepos
+* CD: code
+* LB: libélé
 
 

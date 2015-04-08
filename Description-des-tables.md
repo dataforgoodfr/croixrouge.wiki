@@ -1,12 +1,23 @@
 _Ce wiki est une ébauche de description des tables de la base de données mise à disposition par la Croix Rouge. N'hésitez pas à contribuer !_
 
-Les fichiers sont réparties suivant quatre préfixes : 
+Les fichiers sont réparties suivant 5 préfixes : 
 
-- ART
-- BEN
-- [DIM](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM) : table de correspondances
-- STO
+- [DIM](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM) : tables de correspondances
+- ART : dstribution des articles par entrepos par mois (famille d'article, sous famille d'article, globale)
+- BEN : distribution par type de bénéficiaires par entrepos par mois (tranche de revenus, sexe, status familial, ...)
+- STO : stocks disponible par mois par entrepos, avec les informations sur l'origine du don
+- DIS : information sur le nombre et le type de foyers qui a bénéficié de la distribution, par entrepos, par mois
 
-
+un peu de nomenclature pour comprendre les noms de table
+STO: stock
+DIS: distribution
+ART: article
+FOUR: fournisseur
+BEN: beneficiaire
+ORI: origine
+SS(SUR)_FAM_ART: sous(sur) famille article
+U2A: code des entrepos
+CD: code
+LB: libélé
 
 

@@ -73,6 +73,7 @@ Peut on avoir la fonction qui fait le report, pour mieux comprendre la logique m
 - quels régions sont couvertes comme il faut ? (on peut pe le retrouver depuis data => valider qu’il n’y a pas eu de mise en prod progressive… difficile à partir du moment où on voudra faire du voisinage, du coup, en effet, besoin de savoir quelle région 100% valide pour focaliser dessus)
 
 ### misc
+- qu'un peu venir au meetup parler du métier?
 - comment ça se passe point de vue quota: limite de poids, de tarif?
 - fréquence limite (ou alors c’est l’ouverture de l’entrepos, et dans ce cas, a t’on l’info?)
 - ce serait intéressant de “visiter” un magasin à Paris

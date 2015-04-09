@@ -66,9 +66,9 @@ Peut on avoir la fonction qui fait le report, pour mieux comprendre la logique m
 ### gnl
 - Quels sont les leviers d'ations possibles existants ?
 - Aller voir des enseignes avec un besoin précis, est ce que c'est réalisable ? 
+- Comment les magasins réalisent ils leurs besoins d'approvisionnement ?
 - la péremption, ça marche comment ? c'est enregistré ? on connait les gachis par article ?
 - Peux on avoir les data brutes de distribution (les aggrégées famille article ne commencent qu'en 2014, et surfamille il y a des bugs), ça nous donnera la demande - les stocks donnent l'offre
-- Comment les magasins réalisent ils leurs besoins d'approvisionnement ?
 - y a t'il des produits sur lesquels il vaut mieux se focaliser (soit qu'ils sont souvent en rupture, ou qu'il est possible d'en demander plus en avance, ou qu'ils sont vraiment de première nécessité pour les bénéficiaires)
 - quels régions sont couvertes comme il faut ? (on peut pe le retrouver depuis data => valider qu’il n’y a pas eu de mise en prod progressive… difficile à partir du moment où on voudra faire du voisinage, du coup, en effet, besoin de savoir quelle région 100% valide pour focaliser dessus)
 

@@ -38,6 +38,10 @@ La plupart des produits distribués ne sont pas périssables (conserves, plat de
 
 - Les Centres Communal d'Action Solidaire ([CCAS](http://aide-financiere.net/bons-alimentaires-ccas-croix-rouge/)) représentent 90% des centres de la Croix Rouge. Ils visent à répondre aux situations d'urgence en distribuant des denrées contre une participation symbolique (0.5€).
 
-- Les [épiceries solidaires](http://www.epiceries-solidaires.org/) représentent 10% des centres de la Croix Rouge. Ils visent à réinsérer des personnes en difficulté dans le circuit économique en leur permettant de réaliser leurs achats pour 10% de la valeur des produits. 
+- Les [épiceries solidaires](http://www.epiceries-solidaires.org/) représentent 10% des centres de la Croix Rouge. Ils visent à réinsérer des personnes en difficulté dans le circuit économique en leur permettant de réaliser leurs achats pour seulement 10% de la valeur des produits. 
 
-### Comment 
+### Qui a le droit de bénéficier de l'aide alimentaire ? 
+
+Les bénéficiaires sont éligibles en fonction du niveau de leur reste à vivre (différence entre leurs revenus et leurs charges). 
+
+Afin d'éviter une situation d'assistanat, les dossiers des bénéficiaires sont réévalués tous les ans par les services sociaux. 

@@ -1,5 +1,9 @@
 _Ce wiki est une ébauche de description des tables de la base de données mise à disposition par la Croix Rouge. N'hésitez pas à contribuer !_
 
+La Croix Rouge a mis en place avec IBM France la plateforme AIDA (base Sage ERP X3). 
+
+Nous disposons d'un premier dump agrégé de cette base. 
+
 Les tables sont réparties suivant 5 préfixes : 
 
 - [DIM](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM) : tables de correspondances

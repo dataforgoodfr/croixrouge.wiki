@@ -33,3 +33,11 @@ La plupart des produits distribués ne sont pas périssables (conserves, plat de
 - Territoire de Belfort
 - Guyane
 - L'Ariège
+
+### Quelle est la différence entre les épiceries solidaires et les centres de distribution ? 
+
+- Les Centres Communal d'Action Solidaire ([CCAS](http://aide-financiere.net/bons-alimentaires-ccas-croix-rouge/)) représentent 90% des centres de la Croix Rouge. Ils visent à répondre aux situations d'urgence en distribuant des denrées contre une participation symbolique (0.5€).
+
+- Les [épiceries solidaires](http://www.epiceries-solidaires.org/) représentent 10% des centres de la Croix Rouge. Ils visent à réinsérer des personnes en difficulté dans le circuit économique en leur permettant de réaliser leurs achats pour 10% de la valeur des produits. 
+
+### Comment 

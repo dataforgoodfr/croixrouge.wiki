@@ -1,15 +1,29 @@
 _La liste des données INSEE que nous utilisons est inspirée de ce [blogpost](http://ants.builders/blog/18-02-2014/predicting-abstention-rate-using-open-data.html) et peut être téléchargée depuis [cette page](http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/donnees-detaillees_tableau.htm) N'hésitez pas à compléter !_
 
-### base-cc-coupl-fam-men-2010
+### base-cc-coupl-fam-men-2010.zip
 
 - Source : http://www.insee.fr/fr/themes/detail.asp?reg_id=99&ref_id=base-cc-couples-familles-menages-2011
 - Données : données sur la famille, la composition du ménage et la situation matrimoniale.
 - Sources : recensements de la population.
 - Niveaux géographiques : commune, arrondissement municipal.
+- Année : 2010
+
+### base-cc-demo-entreprises-12.zip
+
+- Description : nombre d’entreprises et d’établissements actifs du champ marchand non agricole selon l’activité en 5 postes regroupés, selon le statut pour les entreprises ; nombre de créations d’entreprises et d’établissements selon les mêmes critères
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/dem-ent.htm
+- Niveaux géographiques : commune, arrondissement municipal, département, zone d'emploi.
+- Année : 2012
+
+### base-cc-evol-struct-pop-2010.zip
+
+- Description : évolution et structure par âge et par sexe de la population ; indicateurs démographiques essentiels, informations sur la structure de la population par catégorie socioprofessionnelle.
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/evol_struc_pop.htm
+- Niveaux géographiques : niveau commune (y compris arrondissements municipaux)
 - Année : 2011
 
-### base-cc-demo-entreprises-13
+### base-cc-logement-2010.zip
 
-- Source : http://www.insee.fr/fr/themes/detail.asp?reg_id=99&ref_id=base-cc-demo-entreprises
-- Niveaux géographiques : commune, arrondissement municipal, département, zone d'emploi.
-- Année : 2006 - 2013
+- Description : part des résidences principales, résidences secondaires, logements vacants etc.. 
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/logement.htm
+- Niveaux géographiques : arrondissement municipal, commune

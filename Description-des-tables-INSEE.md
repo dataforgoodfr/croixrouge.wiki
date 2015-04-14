@@ -27,3 +27,25 @@ _La liste des données INSEE que nous utilisons est inspirée de ce [blogpost](h
 - Description : part des résidences principales, résidences secondaires, logements vacants etc.. 
 - Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/logement.htm
 - Niveaux géographiques : arrondissement municipal, commune
+
+### base-cc-rev-fisc-loc-menage-10.zip
+
+- Description : revenus fiscaux des ménages
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/revenu-niveau-vie.htm
+- Niveaux géographiques : commune, arrondissement 
+
+### base-cc-salaire-net-horaire-moyen-10.zip
+
+- Description : Salaire net moyen selon la CSP, sexe, âge 
+- Source - http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/sal-rev-act.htm
+- Niveaux géographiques : arrondissement municipal, commune, canton ou ville, arrondissement, département, zone d'emploi, EPCI, région, France de province, France métropolitaine, France.
+
+### equip-serv-commerce-com-12.zip
+
+- Description : liste et type de magasins (supermarché, hypermarché, etc..) par communes
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/caracteristiques-commerce.htm
+- Niveaux géographiques : commune
+
+### equip-serv-medical-para-com.zip
+
+- 

@@ -48,4 +48,18 @@ _La liste des données INSEE que nous utilisons est inspirée de ce [blogpost](h
 
 ### equip-serv-medical-para-com.zip
 
-- 
+- Description : Nombre et types de médecins, services médicaux par commune
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/personnels-equipements-sante.htm
+- Niveaux géographiques : arrondissement municipal, commune, IRIS.
+
+### equip-serv-particuliers-com-12.zip
+
+- Description : Services au particulier (gendarmerie, cour d'appel, tribunal, pompe funèbre etc..)
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/car-ser.htm
+- Niveaux géographiques : commune
+
+### equip-sport-loisir-socio-com-12.zip
+
+- Description : équipement sportif et de loisir (piscine, tennis, sport nautique etc..) par commune
+- Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/equip-sport-loisir-socio.htm
+- Niveaux géographiques : commune, arrondissement

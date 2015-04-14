@@ -34,14 +34,35 @@ La plupart des produits distribués ne sont pas périssables (conserves, plat de
 - Guyane
 - L'Ariège
 
-### Quelle est la différence entre les épiceries solidaires et les centres de distribution ? 
+### Comment la Croix Rouge française oriente t elle les publics de l'aide alimentaire ? 
 
-- Les Centres Communal d'Action Solidaire ([CCAS](http://aide-financiere.net/bons-alimentaires-ccas-croix-rouge/)) représentent 90% des centres de la Croix Rouge. Ils visent à répondre aux situations d'urgence en distribuant des denrées contre une participation symbolique (0.5€).
+80% des unités d’aide alimentaire de la Crf sont des centres de distribution, 10% d’épicerie sociale, 10% autres (maraude, distribution de repas, etc…).
 
-- Les [épiceries solidaires](http://www.epiceries-solidaires.org/) représentent 10% des centres de la Croix Rouge. Ils visent à réinsérer des personnes en difficulté dans le circuit économique en leur permettant de réaliser leurs achats pour seulement 10% de la valeur des produits. 
+- Public **en situation transitoire** Action « Epicerie Sociale »
+ - Ex : les foyers de travailleurs pauvres
+ - Enjeu : prévenir un risque de précarisation accrue
+ - Action : soulager les postes de charges trop lourds (énergie, alimentation, …)
+
+- Public **en situation pérenne** Action « Centre de distribution »
+ – Ex : les familles monoparentales avec enfants en bas âge, les retraités, les personnes non employables pour raisons de santé
+ – Enjeu : se maintenir dans la société + sortir de la dépendance aux aides sociales
+ – Action : orienter vers les aides légales, accompagner par des activités/ateliers
+
+### Comment sont coordonnées les actions de la Croix Rouge française et des travailleurs sociaux ? 
+
+- Priorité à l’évaluation socio-économique des bénéficiaires par un travailleur social (généralement un CCAS)
+- Priorité à la décision d’octroi de l’aide alimentaire par la CRF
+- Objectif : complémentarité de l’aide sociale d’Etat (CCAS) et de l’action sociale associative
+- Outils : convention de partenariat, fiche navette, guide d’orientation
 
 ### Qui a le droit de bénéficier de l'aide alimentaire ? 
 
 Les bénéficiaires sont éligibles en fonction du niveau de leur reste à vivre (différence entre leurs revenus et leurs charges). 
 
-Afin d'éviter une situation d'assistanat, les dossiers des bénéficiaires sont réévalués tous les ans par les services sociaux. 
+critères|CENTRE DE DISTRIBUTION CRF | EPICERIE SOCIALE CRF
+---|---|---
+Durée de l’aide alimentaire|Réévaluation annuelle|6 mois (3 mois renouvelable 1 fois)
+Projet social|Pas obligatoire|Obligatoire
+Mise à disposition des denrées|Panier pré-rempli ou libre-service|Libre-service
+Participation financière aux bénéficiaires|Participation de solidarité symbolique (forfaitaire ou selon la composition du foyer )|Participation financière indexée sur la valeur marchande de chaque denrée (max 10% ou 30% selon le type de produits)
+Fréquence de passage des bénéficiaires|Minimum 2 fois par mois|Minimum une fois par semaine

@@ -2,11 +2,9 @@
 
 _Ceci est un Wiki en élaboration, n'hésitez pas à contribuer !_
 
-Le projet Croix Rouge de Data For Good est [décrit ici](https://github.com/dataforgoodfr/croixrouge/blob/master/README.md)
-
-Dans ce wiki vous trouverez les informations suivantes:
-
 ## Contexte 
+
+Le projet Croix Rouge de Data For Good est [décrit ici](https://github.com/dataforgoodfr/croixrouge/blob/master/README.md)
 
 Vous trouverez une première description du fonctionnement de l'aide alimentaire en France, [en suivant ce lien](https://github.com/dataforgoodfr/croixrouge/wiki/La-distribution-alimentaire-en-France)
 

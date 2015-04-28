@@ -6,11 +6,11 @@ Le projet Croix Rouge de Data For Good est [décrit ici](https://github.com/data
 
 Dans ce wiki vous trouverez les informations suivantes:
 
-# Contexte 
+## Contexte 
 
-- une description de comment se passe la distribution d'[aide alimentaire en France](https://github.com/dataforgoodfr/croixrouge/wiki/La-distribution-alimentaire-en-France)
+Vous trouverez une première description du fonctionnement de l'aide alimentaire en France, [en suivant ce lien](https://github.com/dataforgoodfr/croixrouge/wiki/La-distribution-alimentaire-en-France)
 
-# Data
+## Data
 
 Deux sets de données ont été mis à notre disposition : 
 
@@ -31,4 +31,6 @@ Les données sont agrégées par mois et par centre.
 
 **Source** : Les données brutes AIDA sont stockées sur la plateforme Google BigQuery (demandez un accès à hello@dataforgood.fr)
 
-# 
+## Communication avec la Croix Rouge 
+
+Vous pouvez ajouter vos questions pour la Croix Rouge [ici](https://github.com/dataforgoodfr/croixrouge/wiki/Questions-pour-la-Croix-Rouge), nous tâcherons de réaliser des communications en blocs pour éviter les allers retours trop fréquents. 

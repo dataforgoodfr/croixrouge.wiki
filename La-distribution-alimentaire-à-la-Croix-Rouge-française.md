@@ -18,7 +18,7 @@ Plusieurs initiatives sont proposées, parmi lesquelles l'obligation pour les gr
 
 ### Quels sont les fournisseurs des centres de la Croix Rouge ? 
 
-La plupart des centres de distribution de la Croix Rouge sont alimentés par la [Banque Alimentaire](www.banquealimentaire.org). Les Banques Alimentaires fonctionnent sous forme fédérations départementales. 
+La plupart des centres de distribution de la Croix Rouge sont alimentés par la [Banque Alimentaire](http://www.banquealimentaire.org). Les Banques Alimentaires fonctionnent sous forme fédérations départementales. 
  
 Les fournisseurs de la Banque Alimentaire sont :
 

@@ -12,7 +12,9 @@ Après plusieurs années de réformes, la PAC produit moins d'excédents et donc
 
 L'équivalent français est la [PNAA (Plan National d'Aide Alimentaire) régit par FranceAgriMer](http://www.franceagrimer.fr/Aides/Programmes-sociaux/Plan-national-d-aide-alimentaire-PNAA)
 
-Plusieurs initiatives politiques veulent imposer aux enseignes de la grande distribution la donation de leur stocks de produits invendus [voir la proposition de loi du député Jean Pierre Decool](http://www.assemblee-nationale.fr/14/propositions/pion2213.asp). 
+En octobre 2014, le gouvernement missionne Guillaume GAROT (ministre délégué à l'Agroalimentaire) afin qu'il établisse une série de recommandations pour lutter contre le gaspillage alimentaire. Les résultats de cette mission parlementaire sont résumées [dans ce document](http://agriculture.gouv.fr/IMG/pdf/Rapport-Gaspillage-alimentaire_cle0ea927.pdf). 
+
+Plusieurs initiatives sont proposées, parmi lesquelles l'obligation pour les grandes et moyennes surfaces de donner leurs stocks de denrées invendues. 
 
 ### Quels sont les fournisseurs des centres de la Croix Rouge ? 
 

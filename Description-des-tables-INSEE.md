@@ -63,3 +63,17 @@ _La liste des données INSEE que nous utilisons est inspirée de ce [blogpost](h
 - Description : équipement sportif et de loisir (piscine, tennis, sport nautique etc..) par commune
 - Source : http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/equip-sport-loisir-socio.htm
 - Niveaux géographiques : commune, arrondissement
+
+### BPE13_ensemble_xy_dbase.zip
+
+- Description : Base Permanente des équipements _géolocalisés_ (attention, ne contient pas certains des types d'équipements présents dans les extraits statistiques listés aux points précédents, manquent en particuliers les commerces)
+- Source : http://www.insee.fr/fr/themes/detail.asp?reg_id=99&ref_id=fd-bpe13&page=fichiers_detail/BPE13/telechargement.htm
+- Documentation : http://www.insee.fr/fr/ppp/bases-de-donnees/fichiers_detail/BPE13/doc/contenu_BPE13_ensemble_xy.pdf
+- Niveaux géographiques : position exacte de chaque équipement (lat/long)
+
+### 200m-carreaux-metropole.zip
+
+- Description : structure de la population (age, revenus, logement) par carreau de 200m de coté
+- Source : http://www.insee.fr/fr/themes/detail.asp?reg_id=0&ref_id=donnees-carroyees&page=donnees-detaillees/donnees-carroyees/donnees-carroyees-200m.htm
+- Documentation : http://www.insee.fr/fr/themes/detail.asp?reg_id=0&ref_id=donnees-carroyees&page=donnees-detaillees/donnees-carroyees/donnees_carroyees_diffusion.htm
+- Niveaux géographiques : carreaux de 200m de coté

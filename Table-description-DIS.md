@@ -13,6 +13,7 @@ QTE_NETTE | quantite nette distribuee
 POIDS_NET | poids net distribue
 
 apercu:
+
 ID_MOIS |CD_U2A|CD_FAM_ART|QTE_NETTE|POIDS_NET
 ------- |------- |------- |------- |------- 
 201412|U2402|FOF|190|17.880

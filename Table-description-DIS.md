@@ -12,7 +12,7 @@ CD_FAM_ART | code de la famille d'articles
 QTE_NETTE | quantite nette distribuee
 POIDS_NET | poids net distribue
 
-apercu:
+Apercu:
 
 ID_MOIS |CD_U2A|CD_FAM_ART|QTE_NETTE|POIDS_NET
 ------- |------- |------- |------- |------- 
@@ -33,7 +33,8 @@ QTE_NETTE | quantite nette distribuee
 POIDS_NET | poids net distribue
 
 
-apercu:
+Apercu:
+
 ID_MOIS |CD_U2A|CD_SUR_FAM_ART|QTE_NETTE|POIDS_NET
 ------- |------- |------- |------- |------- 
 201101|U1401|PGS|1597|219.690
@@ -66,7 +67,8 @@ ID_MOIS|CD_U2A|NB_FOYER_BEN|NB_AYANTDROIT_FOYER_BEN|NB_DIS_FOYER_BEN|NB_DIS_AYAN
 
 ### DIS_FOYER_TYPE
 
-``` ```
+```no description```
+
 Colonne|Description
 -------|-----------
 ID_MOIS| code du mois
@@ -79,6 +81,7 @@ NB_AYANTDROITS_SERVIS | nombre d'ayant droit ayant ete servis
 NB_AYANTDROITS_SERVIS_CUM | cumul sur quoi ? ...
 
 Apercu:
+
 ID_MOIS|CD_U2A|CD_TYP_FOYER_BEN|NB_DIS|NB_FOYERS_SERVIS|NB_FOYERS_SERVIS_CUM|NB_AYANTDROITS_SERVIS|NB_AYANTDROITS_SERVIS_CUM
 --|--|--|--|--|--|--|--
 201101|U0701|5|16|16|16|16|16
@@ -99,6 +102,7 @@ FREQ_PASSAGE_HAUTE| N/A
 FREQ_PASSAGE_BASSE| N/A
 
 Apercu:
+
 ID_MOIS|CD_U2A|FREQ_PASSAGE_MOYENNE|FREQ_PASSAGE_HAUTE|FREQ_PASSAGE_BASSE
 --|--|--|--|--
 201503|U9505|4|4|4

@@ -13,13 +13,15 @@ E1101|Entrepôt dept. Carcassonne|15|11|DD DE L AUDE|91|LANGUEDOC-ROUSSILLON
 E1301|Entrepôt d'Aix en Provence|17|13|DD DES BOUCHES-DU-RHONE|93|PROVENCE-ALPES-COTE-D AZUR
 E3001|Entrepôt de Beaucaire|400|30|DD DU GARD|91|LANGUEDOC-ROUSSILLON
 
-- CD_U2A: code de l'entrepot de la Croix Rouge
-- LB_U2A: libelle du centre
-- CD_STR: ?
-- CD_DEPT: code du departement
-- LB_DEPT: nom du departement
-- CD_REGION: code de la region
-- LB_REGION: nom de la region
+Colonne | Valeur
+------- | -------
+CD_U2A | code de l'entrepot de la Croix Rouge
+LB_U2A | libelle du centre
+CD_STR | ?
+CD_DEPT | code du departement
+LB_DEPT | nom du departement
+CD_REGION | code de la region
+LB_REGION | nom de la region
 
 Remarques:
 - CD_U2A semble regrouper differents types de lieux: centre de distribution/ entrepots... Peut-etre serait-il interessant d'arriver a separer ces lieux par type ? (tous ces lieux correspondent-ils a des centres de distribution ou certains ne sont-ils utilises que pour le stockage ?)

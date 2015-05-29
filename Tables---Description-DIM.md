@@ -4,15 +4,6 @@ Les tables DIM sont des tables de correspondances :
 
 Code et localisation de chacun des centres de distribution / entrepots de la Croix Rouge.
 
-CD_U2A|LB_U2A|CD_STR|CD_DEPT|LB_DEPT|CD_REGION|LB_REGION
------|-------|-----|-------|--------|---------|---------
-A1|Siège|1|None|None|None|None
-E0101|Entrepôt de Saint Nizier le Désert|5|01|DD DE L AIN|82|RHONE-ALPES
-E0901|Entrepôt dept. Ariège|13|09|DD DE L ARIEGE|73|MIDI-PYRENEES
-E1101|Entrepôt dept. Carcassonne|15|11|DD DE L AUDE|91|LANGUEDOC-ROUSSILLON
-E1301|Entrepôt d'Aix en Provence|17|13|DD DES BOUCHES-DU-RHONE|93|PROVENCE-ALPES-COTE-D AZUR
-E3001|Entrepôt de Beaucaire|400|30|DD DU GARD|91|LANGUEDOC-ROUSSILLON
-
 Colonne | Valeur
 ------- | -------
 CD_U2A | code de l'entrepot de la Croix Rouge

@@ -1,5 +1,8 @@
 Les tables DIS concernent les données de distribution par centre de distribution et par mois : 
 
+#
+
+
 # DIS_FOYER
 
 Par mois et par centre de distribution, nombre de foyers ayant reçu une distribution. 

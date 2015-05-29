@@ -2,31 +2,6 @@ Les tables DIM sont des tables de correspondances.
 
 version: 2015-04-03-db-aida_pri.sql, commit #f4d6d77f72c487c9295fa36982ff0946595cc0f2
 
-TODO:
-- DIM_DATE : beaucoup d'informations redondantes a supprimer dans cette table
-- DIM_SEXE : supprimer la table. Dans les tables ou cette info est presente, coder par H/F/HF
-- DIM_STR_DEPT : table vide a supprimer
-- DIM_TYPO_FOYER_BEN : cf combien de beneficiaires dans chaque categorie. Si aucun dans "abcde", supprimer cette categorie
-- toutes les tables: regler les problemes d'encodage (remplacer les "\xe9" par les lettres sans accent)
-
-
-Questions:
-- DIM_CHARGE : a quoi correspondent ces charges ? Dans quelles autres tables sont-elles utilisees ?
-- DIM_CRIT_REF : ?
-- DIM_TYP_FOUR, DIM_ENS_FOUR, DIM_FOUR, DIM_GRP_FOUR : difference entre type, groupe et "ens" pour un fournisseur ? Redondance ?
-- DIM_FREQ_PASSAGE: frequence de passage de quoi exactement ? ...
-- DIM_HIER_STR : description manquante
-- DIM_LIG_ART : description manquante
-- DIM_FAM_ART & DIM_SS_FAM_ART & DIM_SUR_FAM_ART: quelle difference ? Possibilite de les combiner ?
-- DIM_REVENU : pas tres claire
-- DIM_STATUT_FOYER_BEN : description ?
-- DIM_TYPO_FOYER_BEN : difference entre personne isolee et personne seule ? (isolee = sans abris ?). abcde = ? (a supprimer ?)
-- DIM_TYPO_FOYER_BEN & DIM_STATUT_FOYER_BEN & DIM_TYP_FOYER_BEN": liens ? redondances ou differences ?
-- - CD_U2A semble regrouper differents types de lieux: centre de distribution/ entrepots... Peut-etre serait-il interessant d'arriver a separer ces lieux par type ? (tous ces lieux correspondent-ils a des centres de distribution ou certains ne sont-ils utilises que pour le stockage ?)
-
-Remarques:
-- DIM_FAM_ART & DIM_SS_FAM_ART : toutes les categories de produits ne sont pas des aliments : materiel de camping, parfumerie... 
-
 
 Description detaillee:
 

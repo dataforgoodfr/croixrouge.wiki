@@ -1,3 +1,47 @@
+### BEN_CHARGES_FOURCH
+
+``` Description: fourchettes de nombre de foyers a charge par mois et centre de distribution ```
+
+Colonne|Description
+--- | ---
+ID_MOIS |
+CD_U2A |
+NB_FOYERS_CHARGES_0_99 |  
+NB_AD_CHARGES_0_99 | 
+NB_FOYERS_CHARGES_100_199 |
+NB_AD_CHARGES_100_199 | 
+NB_FOYERS_CHARGES_200_299 | 
+NB_AD_CHARGES_200_299 | 
+NB_FOYERS_CHARGES_300_399 | 
+NB_AD_CHARGES_300_399 | 
+NB_FOYERS_CHARGES_400_ET_PLUS | 
+NB_AD_CHARGES_400_ET_PLUS | 
+
+Apercu:
+
+ID_MOIS | CD_U2A | NB_FOYERS_CHARGES_0_99 | NB_AD_CHARGES_0_99 | NB_FOYERS_CHARGES_100_199 | NB_AD_CHARGES_100_199 | NB_FOYERS_CHARGES_200_299 | NB_AD_CHARGES_200_299 | NB_AD_CHARGES_300_399 | NB_FOYERS_CHARGES_300_399 |NB_FOYERS_CHARGES_400_ET_PLUS | NB_AD_CHARGES_400_ET_PLUS
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+201309|U0101|82|95|0|0|0|0|0|0|0|0
+201309|U0102|2|2|1|4|1|1|1|2|17|44
+201309|U0103|81|179|0|0|0|0|0|0|0|0
+
+
+### NOM TABLE
+
+``` Description: ```
+
+Colonne|Description
+--- | ---
+var1 |
+var2 |
+var3 |  
+
+Apercu:
+
+var1 | var2 | var3
+--- | --- | --- 
+
+
 ### BEN_CHARGES_POSTE
 Pour chaque mois et pour chaque centre de distribution, liste le nombre de postes par type de revenu / aides. 
 

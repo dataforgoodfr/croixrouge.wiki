@@ -241,7 +241,146 @@ ID_MOIS | CD_U2A | CD_STATUT_FOYER_BEN | NB_FOYER_EFF
 201402 | U8201           |        3        |    4 
 
 
-### NOM TABLE
+### BEN_REVENUS_FOURCH
+
+``` Description: N/A```
+
+Colonne|Description
+--- | ---
+ID_MOIS |
+CD_U2A |
+NB_FOYERS_REVENUS_0_99 |  
+NB_AD_REVENUS_0_99 |
+NB_FOYERS_REVENUS_100_199 |
+NB_AD_REVENUS_100_199 |
+NB_FOYERS_REVENUS_200_299 |
+NB_AD_REVENUS_200_299 |
+NB_FOYERS_REVENUS_300_399 |
+NB_AD_REVENUS_300_399|
+NB_FOYERS_REVENUS_400_ET_PLUS |
+NB_AD_REVENUS_400_ET_PLUS |
+
+
+Apercu:
+
+ID_MOIS |CD_U2A| NB_FOYERS_REVENUS_0_99| NB_AD_REVENUS_0_99 | NB_FOYERS_REVENUS_100_199 | NB_AD_REVENUS_100_199 |NB_FOYERS_REVENUS_200_299 | NB_AD_REVENUS_200_299 | NB_FOYERS_REVENUS_300_399 | NB_AD_REVENUS_300_399 |NB_FOYERS_REVENUS_400_ET_PLUS | NB_AD_REVENUS_400_ET_PLUS
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
+201309|U0101|82|95|0|0| 0| 0 | 0 | 0|0    |                     0
+201309|U0102|1|1 | 1|10 | 0  | 2 | 318 |48
+
+### BEN_REVENUS_FOURCH_N
+
+``` Description: N/A```
+
+Colonne|Description
+--- | ---
+ID_MOIS |
+CD_U2A |
+NB_FOYERS_REVENUS_0 |  
+NB_AD_REVENUS_0 |
+NB_FOYERS_REVENUS_1_499 |
+NB_AD_REVENUS_1_499 |
+NB_FOYERS_REVENUS_500_899 |
+NB_AD_REVENUS_500_899 |
+NB_FOYERS_REVENUS_900_et_plus |
+NB_AD_REVENUS_900_et_plus|
+
+Apercu:
+
+ID_MOIS |CD_U2A| NB_FOYERS_REVENUS_0 | NB_AD_REVENUS_0 | NB_FOYERS_REVENUS_1_499 | NB_AD_REVENUS_1_499 |  NB_FOYERS_REVENUS_500_899 | NB_AD_REVENUS_500_899 | NB_FOYERS_REVENUS_900_et_plus | NB_AD_REVENUS_900_et_plus
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
+201406|U0101|39 | 80|0 |0| 0| 0 |0 | 0
+201406|U0102|1| 1 |0 |0|3| 3|6| 9
+
+
+### BEN_REVENUS_FOURCH_NEW
+
+``` Description: N/A```
+
+Colonne|Description
+--- | ---
+ID_MOIS |
+CD_U2A |
+NB_FOYERS_REVENUS_0 |  
+NB_AD_REVENUS_0 |
+NB_FOYERS_REVENUS_1_499 |
+NB_AD_REVENUS_1_499 |
+NB_FOYERS_REVENUS_500_899 |
+NB_AD_REVENUS_500_899 |
+NB_FOYERS_REVENUS_900_et_plus |
+NB_AD_REVENUS_900_et_plus|
+
+Apercu:
+
+ID_MOIS |CD_U2A| NB_FOYERS_REVENUS_0 | NB_AD_REVENUS_0 | NB_FOYERS_REVENUS_1_499 | NB_AD_REVENUS_1_499 |  NB_FOYERS_REVENUS_500_899 | NB_AD_REVENUS_500_899 | NB_FOYERS_REVENUS_900_et_plus | NB_AD_REVENUS_900_et_plus
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- 
+201404|U0101|61|97| 0| 0|0|0 | 0 | 0
+201404|U0102|4|4|3|4|9|13|15|34
+
+### BEN_REVENUS_NB_FICHES
+
+``` Description: N/A```
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A| centre de distribution
+NB| nombre de fiches
+ 
+
+Apercu:
+
+ID_MOIS| CD_U2A |NB
+--- | --- | --- 
+201309 | U1701 | 509
+201309 | U0505 | 70
+201309 | U3315 | 419
+
+
+### BEN_REVENUS_NB_FICHES_N
+
+``` Description: N/A```
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A| centre de distribution
+NB| nombre de fiches
+ 
+
+Apercu:
+
+ID_MOIS| CD_U2A |NB
+--- | --- | --- 
+201406  | U0614 | 589
+201406 | U3705 | 32
+201406 | U7905 | 144
+
+
+
+
+### BEN_REVENUS_POSTE
+
+``` Description: N/A ```
+
+   
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_REVENU |  
+NB |
+
+Apercu:
+
+ID_MOIS |CD_U2A| CD_REVENU|  NB
+--- | --- | --- | ---
+201309 | U7904 | 9 | 110
+201309 | U0205 | 9 | 114
+201309  | U2402  | 11 | 4
+
+
+### BEN_SEXE_AYANTDROIT
 
 ``` Description: ```
 
@@ -255,6 +394,8 @@ Apercu:
 
 var1 | var2 | var3
 --- | --- | --- 
+
+
 
 
 

@@ -112,6 +112,87 @@ ID_MOIS|CD_U2A|CD_REVENU|NB
 201309|U5701|1|99
 201309|U8205|9|12
 
+### BEN_CODE_FOYER_EFF
+
+``` Description: statut du foyer par mois, centre de distribution et identifiant du beneficiaire ```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_BENEF | code du beneficiaire.
+CD_STATUT_FOYER |  statut du foyer du beneficiaire. Correspondance dans DIM_STATUT_FOYER_BEN.
+
+Apercu:
+
+ID_MOIS |CD_U2A|  CD_BENEF| CD_STATUT_FOYER
+--- | --- | --- 
+201402 | U7101| 100000763|               2
+201402  |U8205 |110001037   |            3
+201402  |U2201 |110000987    |           2
+
+
+### BEN_CRIT_ELIG
+
+``` Description: le nombre de beneficiaires par critere d'elligibilite, mois et centre de distribution ```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_CRIT_REF |  critere d'elligibilite. Correspondance dans ?
+NB | nombre de beneficiaires
+
+
+Apercu:
+
+ID_MOIS |CD_U2A| CD_CRIT_REF| NB
+--- | --- | --- | ---- 
+201309|     A1 |          3 | 1
+201309|  U8801       |    1  |1
+201309 | U1703  |         1|  1
+
+
+### BEN_DUREE_DROIT
+
+``` Description: par mois et centre de distribution, le nombre de foyers et ayant droits , ayant droit aux services de la croix rouge pendant une certaine duree (pas sur...)  ```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+num_foyers_duree_moins_un_an | nombre de foyers ayant droit aux services de la CR pendant moins d'un an 
+num_ad_duree_moins_un_an | nombre d'ayant-droit ayant droit aux services de la CR pendant moins d'un an 
+num_foyers_duree_plus_un_an | nombre de foyers ayant droit aux services de la CR pendant plus d'un an 
+num_ad_duree_plus_un_an | nombre d'ayant-droit ayant droit aux services de la CR pendant plus d'un an 
+num_foyers_date_invalide | nombre de foyers avec date de droit invalide
+num_ad_date_invalide | nombre d'ayant droit avec date de droit invalide
+
+
+Apercu:
+
+ID_MOIS | CD_U2A | num_foyers_duree_moins_un_an | num_ad_duree_moins_un_an | num_foyers_duree_plus_un_an | num_ad_duree_plus_un_an | num_foyers_date_invalide | num_ad_date_invalide
+--- | --- | --- | ---- | ---- | ---- | ---- | ---
+201406|U0101|17|37|2|43|NA|NA
+201406|U0102|10|13|0| 0 | NA | NA
+201406|U0103|20|51|23|47| NA  | NA
+
+
+### NOM TABLE
+
+``` Description: ```
+
+Colonne|Description
+--- | ---
+var1 |
+var2 |
+var3 |  
+
+Apercu:
+
+var1 | var2 | var3
+--- | --- | --- 
+
 
 ### NOM TABLE
 

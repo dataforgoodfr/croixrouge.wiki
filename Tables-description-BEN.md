@@ -126,7 +126,7 @@ CD_STATUT_FOYER |  statut du foyer du beneficiaire. Correspondance dans DIM_STAT
 Apercu:
 
 ID_MOIS |CD_U2A|  CD_BENEF| CD_STATUT_FOYER
---- | --- | --- 
+--- | --- | --- | ---
 201402 | U7101| 100000763|               2
 201402  |U8205 |110001037   |            3
 201402  |U2201 |110000987    |           2
@@ -178,6 +178,69 @@ ID_MOIS | CD_U2A | num_foyers_duree_moins_un_an | num_ad_duree_moins_un_an | num
 201406|U0103|20|51|23|47| NA  | NA
 
 
+### BEN_DUREE_FOYER
+
+``` Description: N / A```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+MOYENNE | N/A
+MOYENNE_BASSE | N/A
+MOYENNNE_HAUTE | N/A
+
+Apercu:
+
+ID_MOIS | CD_U2A | MOYENNE | MOYENNE_BASSE | MOYENNNE_HAUTE
+--- | --- | --- | --- | ---
+201309  |U0101|     324  |          61 |           467
+201309  |U0102 |    121     |       93     |       147
+201309  |U0103 |    291     |       88    |        479
+
+
+### BEN_DUREE_FOYER_N
+
+``` Description: N / A```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+MOYENNE | N/A
+MOYENNE_BASSE | N/A 
+MOYENNNE_HAUTE | N/A
+
+Apercu:
+
+ID_MOIS | CD_U2A | MOYENNE | MOYENNE_BASSE | MOYENNNE_HAUTE
+--- | --- | --- | --- | ---
+201309  |U0101|     324  |          61 |           467
+201309  |U0102 |    121     |       93     |       147
+201309  |U0103 |    291     |       88    |        479
+
+
+
+### BEN_NB_FOYER_EFF
+
+``` Description: ```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_STATUT_FOYER_BEN | statut du foyer
+NB_FOYER_EFF | nombre de foyers (effectifs ?)
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_STATUT_FOYER_BEN | NB_FOYER_EFF
+--- | --- | --- | ---
+201402  |U4401 |                   2    |       47
+201402 | U4402 |                  2      |     22
+201402 | U8201           |        3        |    4 
+
+
 ### NOM TABLE
 
 ``` Description: ```
@@ -192,6 +255,7 @@ Apercu:
 
 var1 | var2 | var3
 --- | --- | --- 
+
 
 
 ### NOM TABLE

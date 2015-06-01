@@ -1,47 +1,5 @@
 Les tables DIS concernent les données de distribution par centre de distribution et par mois : 
 
-### ART_DIS_FAMILLE
-
-```Par mois, centre de distribution et famille d'article, la quantite nette et poids_net distribue ```
-
-Colonne|Description|
----|------|
-ID_MOIS| code du mois. correspondance dans DIM_DATE
-CD_U2A | code du centre de distribution
-CD_FAM_ART | code de la famille d'articles
-QTE_NETTE | quantite nette distribuee
-POIDS_NET | poids net distribue
-
-Apercu:
-
-ID_MOIS |CD_U2A|CD_FAM_ART|QTE_NETTE|POIDS_NET|
-------- | ------- | ------- | ------- | ------- |
-201412|U2402|FOF|190|17.880
-201412|U2402|LGM|203|175.000
-201412|U0703|FOF|210|46.360
-
-### ART_DIS_SURFAMILLE
-
-```Par mois, centre de distribution et (sur)famille d'article, la quantite nette et poids_net distribue ```
-
-Colonne|Description
---- | ------
-ID_MOIS| code du mois. correspondance dans DIM_DATE
-CD_U2A | code du centre de distribution
-CD_SUR_FAM_ART | code de la (sur)famille d'articles
-QTE_NETTE | quantite nette distribuee
-POIDS_NET | poids net distribue
-
-
-Apercu:
-
-ID_MOIS |CD_U2A|CD_SUR_FAM_ART|QTE_NETTE|POIDS_NET
-------- | ------- | ------- | ------- | ------- 
-201101|U1401|PGS|1597|219.690
-201101|U1401|MTG|128|22.450
-201101|U7101|VOP|33|11.820
-
-
 ### DIS_FOYER
 
 ```Par mois et par centre de distribution, nombre de foyers ayant reçu une distribution.``` 

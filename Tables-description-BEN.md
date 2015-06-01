@@ -54,6 +54,65 @@ ID_MOIS | CD_U2A | NB_FOYERS_CHARGES_0_99 | NB_AD_CHARGES_0_99 | NB_FOYERS_CHARG
 201406|U0103|43|98|0|0|0|0|0|0|0|0
 
 
+### BEN_CHARGES_NB_FICHES
+
+``` Description: nombre de fiches (fiche de quoi ?...) par mois et centre de distribution```
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A| centre de distribution
+NB| nombre de fiches
+ 
+
+Apercu:
+
+ID_MOIS| CD_U2A |NB
+--- | --- | --- 
+201309  |U1701| 510
+201309 | U0505 | 71
+201309 | U3315 | 419
+
+
+### BEN_CHARGES_NB_FICHES_N
+
+``` Description: meme chose que BEN_CHARGES_NB_FICHES. Les dates / centres de distribution sont differents (a verifier si pas de doublons) ```
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A| centre de distribution
+NB| nombre de fiches
+ 
+
+Apercu:
+
+ID_MOIS| CD_U2A |NB
+--- | --- | --- 
+201406 | U0614 | 589
+201406 | U3705 | 32
+201406 | U7905 | 144
+
+
+### BEN_CHARGES_POSTE
+``` description :Pour chaque mois et pour chaque centre de distribution, liste le nombre de postes par type de revenu / aides. ``` 
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois 
+CD_U2A | centre de distribution
+CD_REVENU | type de revenu. Correspondance dans DIM_REVENU.
+NB | nombre de postes (= ?)
+
+Apercu:
+
+ID_MOIS|CD_U2A|CD_REVENU|NB
+-------|------|-------|----
+201309|U2201|18|35
+201309|U5701|1|99
+201309|U8205|9|12
+
+
 ### NOM TABLE
 
 ``` Description: ```
@@ -68,16 +127,3 @@ Apercu:
 
 var1 | var2 | var3
 --- | --- | --- 
-
-
-### BEN_CHARGES_POSTE
-Pour chaque mois et pour chaque centre de distribution, liste le nombre de postes par type de revenu / aides. 
-
-row|ID_MOIS|CD_U2A|CD_REVENU|NB
----|-------|------|-------|----
-0|201309|U2201|18|35
-1|201309|U5701|1|99
-2|201309|U8205|9|12
-
-La correspondance des ``CD_REVENU``se trouve dans la table [DIM_REVENU](https://github.com/dataforgoodfr/croixrouge/wiki/Tables---Description-DIM#dim_revenu)
-

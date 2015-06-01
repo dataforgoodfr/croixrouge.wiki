@@ -603,6 +603,7 @@ CD_TYP_FOYER_BEN | type de foyer
 NB | nombre de foyers
 
 Apercu:
+
 ID_MOIS | CD_U2A | CD_TYP_FOYER_BEN | NB
 --- | --- | ---  | ---  
 201309 | U4703 |               5 |  1
@@ -621,8 +622,9 @@ CD_TYP_FOYER_BEN | type de foyer
 NB | nombre de foyers
 
 Apercu:
+
 ID_MOIS | CD_U2A | CD_TYP_FOYER_BEN | NB
---- | --- | ---  | ---  
+--- | --- | ---  | ---- 
 201406 | U0904     |           1 | 253
 201406 | U0907      |          1  | 306
 201406 | U8214      |          5  |  1

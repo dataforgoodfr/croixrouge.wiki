@@ -382,34 +382,247 @@ ID_MOIS |CD_U2A| CD_REVENU|  NB
 
 ### BEN_SEXE_AYANTDROIT
 
-``` Description: ```
+``` Description: nombre d'hommes/femmes beneficiaires par mois et centre de distribution ```
 
 Colonne|Description
 --- | ---
-var1 |
-var2 |
-var3 |  
+ID_MOIS| mois
+CD_U2A| centre de distribution
+CD_SEXE| sexe
+NB| nombre
 
 Apercu:
 
-var1 | var2 | var3
---- | --- | --- 
+ID_MOIS | CD_U2A| CD_SEXE | NB
+--- | --- | --- | --- 
+201309 | U8203 | 2 | 80
+201309 | U4712 | 1 | 31
+201309 | U0909 | 2 | 45
 
 
+### BEN_SEXE_AYANTDROIT_N
 
-
-
-### NOM TABLE
-
-``` Description: ```
+``` Description: nombre d'hommes/femmes beneficiaires par mois et centre de distribution ```
 
 Colonne|Description
 --- | ---
-var1 |
-var2 |
-var3 |  
+ID_MOIS| mois
+CD_U2A| centre de distribution
+CD_SEXE| sexe
+NB| nombre
 
 Apercu:
 
-var1 | var2 | var3
---- | --- | --- 
+ID_MOIS | CD_U2A| CD_SEXE | NB
+--- | --- | --- | --- 
+201406  |U3301|       2|  25
+201406  |U4712       |1  |22
+201406  |U5501  |     2 | 67
+
+
+
+### BEN_SEXE_CHEFFOYER
+
+``` Description: par mois, centre de distribution et sexe, nombre de chef de foyers (?)```
+
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A| centre de distribution
+CD_SEXE| sexe
+NB| nombre de chefs de foyer
+
+Apercu:
+
+ID_MOIS | CD_U2A| CD_SEXE|  NB
+--- | --- | --- | --- 
+201309 | U8208 | 2 | 131
+201309 | U8802 | 2 | 36
+201309 | U8215 | 2 | 38
+
+### BEN_SEXE_CHEFFOYER_N
+
+``` Description: par mois, centre de distribution et sexe, nombre de chef de foyers (?)```
+
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A| centre de distribution
+CD_SEXE| sexe
+NB| nombre de chefs de foyer
+
+Apercu:
+
+ID_MOIS | CD_U2A| CD_SEXE|  NB
+--- | --- | --- | --- 
+201406  |U1602|       2|  39
+201406  |U0904       |1 |100
+201406  |U0907       |1| 137
+
+
+
+
+### BEN_STATUT_FOYER
+
+``` Description: nombre de foyers par mois, centre de distribution et statut du foyer```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_STATUT_FOYER_BEN|  statut du foyer
+NB_FOYER| nombre de foyers
+
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_STATUT_FOYER_BEN | NB_FOYER
+--- | --- | --- | ---
+201309  | U01    |               3   |     1
+201309  |U0101             |      1     |   1
+201309  |U0101            |       2     |  81
+
+
+### BEN_STATUT_FOYER_N
+
+``` Description: nombre de foyers par mois, centre de distribution et statut du foyer```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_STATUT_FOYER_BEN|  statut du foyer
+NB_FOYER| nombre de foyers
+
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_STATUT_FOYER_BEN | NB_FOYER
+--- | --- | --- | ---
+201406  |   A1          |         3    |    1
+201406  |  U01            |       3      |  1
+201406 | U0101           |        1    |    1
+
+
+
+### BEN_TRANCHE_AGE
+
+``` Description: le nombre d'ayant droit par mois centre de distribution et tranche d'age```
+
+Colonne|Description
+--- | ---
+ID_MOIS| mois
+CD_U2A | centre de distribution
+CD_TRANCHE_AGE |  tranche d'age. Correspondance dans DIM_TRANCHE_AGE.
+NB | nombre de beneficiaires
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_TRANCHE_AGE | NB
+--- | --- | --- | --- 
+201309  | U7101 |             T7 | 85
+201309  | U8205     |        T8 | 126
+201309  | U8208      |       T8 | 36
+
+
+### BEN_TYPO_FOYER
+
+``` Description: le nombre d'ayant droit par "typo" (= ?) , mois et centre de distribution```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_TYPO_FOYER_BEN | "typo" du foyer beneficiaire (= ?)
+NB | nombre d'ayant-droit  
+
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_TYPO_FOYER_BEN | NB
+--- | --- | --- | --- 
+201309  | U2201 |                 4 | 49
+201309  | U4405        |         3 | 2
+201309  | U8208         |        2 | 51
+
+
+### BEN_TYPO_FOYER_N
+
+``` Description: le nombre d'ayant droit par "typo" (= ?) , mois et centre de distribution```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_TYPO_FOYER_BEN | "typo" du foyer beneficiaire (= ?)
+NB | nombre d'ayant-droit  
+
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_TYPO_FOYER_BEN | NB
+--- | --- | --- | --- 
+201406 | U0904      |           1 | 145
+201406 | U8802     |            4 | 10
+201406 | U1602         |        2 | 18
+
+
+### BEN_TYP_FAMILLE
+
+``` Description: nombre de familles beneficiaires par type, mois et centre de distribution```
+
+Colonne|Description
+--- | ---
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_TYP_FAM |  type de famille
+NB | nombre de familles
+
+Apercu:
+
+ID_MOIS | CD_U2A | CD_TYP_FAM | NB
+--- | --- | ---  | ---
+201309 | U4703      |    5  | 1
+201309 | U4402   |       1  |24
+201309 | U8208     |     5  | 1
+
+
+
+
+### BEN_TYP_FOYER
+
+``` Description: nombre de foyers beneficiaires par type, mois et centre de distribution```
+
+Colonne|Description
+--- | ---
+ID_MOIS  | mois
+CD_U2A | centre de distribution
+CD_TYP_FOYER_BEN | type de foyer
+NB | nombre de foyers
+
+Apercu:
+ID_MOIS | CD_U2A | CD_TYP_FOYER_BEN | NB
+--- | --- | ---  | ---  
+201309 | U4703 |               5 |  1
+201309 | U4402   |             1 | 24
+201309 | U8208       |         5  | 1
+
+### BEN_TYP_FOYER_N
+
+``` Description: nombre de foyers beneficiaires par type, mois et centre de distribution```
+
+Colonne|Description
+--- | ---
+ID_MOIS  | mois
+CD_U2A | centre de distribution
+CD_TYP_FOYER_BEN | type de foyer
+NB | nombre de foyers
+
+Apercu:
+ID_MOIS | CD_U2A | CD_TYP_FOYER_BEN | NB
+--- | --- | ---  | ---  
+201406 | U0904     |           1 | 253
+201406 | U0907      |          1  | 306
+201406 | U8214      |          5  |  1

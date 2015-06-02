@@ -313,29 +313,6 @@ ID_MOIS | CD_U2A| CD_SEXE|  NB
 201309 | U8802 | 2 | 36
 201309 | U8215 | 2 | 38
 
-### BEN_SEXE_CHEFFOYER_N
-
-``` Description: par mois, centre de distribution et sexe, nombre de chef de foyers (?)```
-
-
-Colonne|Description
---- | ---
-ID_MOIS| mois
-CD_U2A| centre de distribution
-CD_SEXE| sexe
-NB| nombre de chefs de foyer
-
-Apercu:
-
-ID_MOIS | CD_U2A| CD_SEXE|  NB
---- | --- | --- | --- 
-201406  |U1602|       2|  39
-201406  |U0904       |1 |100
-201406  |U0907       |1| 137
-
-
-
-
 ### BEN_STATUT_FOYER
 
 ``` Description: nombre de foyers par mois, centre de distribution et statut du foyer```

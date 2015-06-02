@@ -1,8 +1,5 @@
 Les tables DIM sont des tables de correspondances.
 
-version: 2015-04-03-db-aida_pri.sql, commit #f4d6d77f72c487c9295fa36982ff0946595cc0f2
-
-
 Description detaillee:
 
 ### DIM_CHARGE
@@ -31,13 +28,8 @@ Colonne | Description
 ------- | -------
 ID_MOIS | ID du mois
 NUM_MOIS | Numero du mois (1 -> 12)
-NUM_INV_MOIS | Le complementaire de NUM_MOIS (inutile !)
-LB_MOIS | nom du mois (inutile)
 NUM_TRIM | numero du trimestre (1->4)
-NUM_INV_TRIM | complementaire du trimestre (inutile)
-LB_TRIM | inutile
 NUM_ANNEE | annee
-LIB_ANNEE | inutile, redondant avec NUM_ANNEE
 DEB_MOIS | debut du mois
 FIN_MOIS | fin du mois
 NB_JR_MOIS | nombre de jours durant le mois
@@ -176,15 +168,6 @@ CD_REVENU|LB_REVENU
 3|Allocations familiales 
 
 
-### DIM_SEXE
-
-correspondance code / sexe
-
-CD_SEXE|LB_SEXE
----|---
-0|HF
-1|Homme
-2|Femme 
 
 ### DIM_SS_FAM_ART
 
@@ -204,9 +187,6 @@ Colonne | Description
 CD_STATUT_FOYER_BEN | N/A
 LB_STATUT_FOYER_BEN | N/A
 
-### DIM_STR_DEPT
-
-```empty table```
 
 ### DIM_SUR_FAM_ART
 

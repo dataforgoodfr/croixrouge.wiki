@@ -1,3 +1,5 @@
+version: 2016-06-02-db-aida_pri.sql
+
 Tables relatifs aux articles (produits) distribues
 
 

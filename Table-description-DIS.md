@@ -1,3 +1,5 @@
+version: 2016-06-02-db-aida_pri.sql
+
 Les tables DIS concernent les données de distribution par centre de distribution et par mois : 
 
 ### DIS_FOYER

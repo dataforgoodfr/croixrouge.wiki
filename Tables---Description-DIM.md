@@ -1,3 +1,5 @@
+version: 2016-06-02-db-aida_pri.sql
+
 Les tables DIM sont des tables de correspondances.
 
 Description detaillee:

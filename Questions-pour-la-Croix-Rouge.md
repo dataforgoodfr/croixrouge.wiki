@@ -55,6 +55,9 @@ ID_MOIS|CD_U2A|QTE_NETTE_TOTALE|POIDS_NETTE_TOTALE|QTE_NETTE_PEAD|POIDS_NETTE_PE
 
 - Pourquoi la table _ART_DIS_FAMILLE_ n'a t elle pas de données avant 201412 ? 
 
+- Beaucoup de donnees absentes pour le mois de mars 2015 (toutes les tables BEN). Que s'est-il passe ?
+
+
 ## Reports actuels
 Que contient les reports? Pour avoir une idée de l’intégrer pour une mise en prod. Soit en ajoutant un paragraph dans le report qui viendrait d’une appli, soit voire même en utilisant uniquement les data du report.
 

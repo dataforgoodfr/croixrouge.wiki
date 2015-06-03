@@ -24,9 +24,8 @@ un peu de nomenclature pour comprendre les noms de table
 * CD: code
 * LB: libélé
 
-
-**Remarques**
 ***
+**Remarques**
 * Beaucoup de donnees sont manquantes pour Mars 2015.
 
 

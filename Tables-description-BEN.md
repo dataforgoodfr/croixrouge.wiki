@@ -1,5 +1,12 @@
 version: 2016-06-02-db-aida_pri.sql
 
+Description generale:  distribution par type de bénéficiaires par entrepos par mois (tranche de revenus, sexe, status familial, ...)
+***
+**Remarques:**
+- Toutes les donnees sont absentes pour Mars 2015
+
+***
+
 ### BEN_CHARGES_FOURCH
 
 ``` Description: fourchettes de nombre de foyers a charge par mois et centre de distribution ```

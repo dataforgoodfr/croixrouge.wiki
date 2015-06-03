@@ -22,21 +22,21 @@ ID_MOIS | CD_U2A | POIDNETTOT
 
 
 ### STO_FOUR_ORI
-```Description: ``` 
+```Description: poids et quantite nette en fonction du mois, du centre de distribution, de l'origine du don et du type d'article.``` 
 
 Colonne|Description
 ------- | -----------
-ID_MOIS |
-CD_U2A |
-CD_ORI_RECPT |
-CD_FOUR |
-CD_UNITE |
-CD_LIG_ART | 
-CD_SUR_FAM_ART |
-CD_FAM_ART |
-CD_SS_FAM_ART |
-POIDS_NET |
-QTE_NETTE |
+ID_MOIS | mois
+CD_U2A | centre de distribution
+CD_ORI_RECPT | origine du don
+CD_FOUR | fournisseur
+CD_UNITE | ?
+CD_LIG_ART | type d'article 
+CD_SUR_FAM_ART | sur famille d'articles
+CD_FAM_ART | famille d'articles
+CD_SS_FAM_ART | sous famille d'article
+POIDS_NET | poids net
+QTE_NETTE | quantite nette
 
 Apercu:
 

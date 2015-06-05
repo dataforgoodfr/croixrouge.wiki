@@ -8,6 +8,7 @@ De 244 variables on passe a 55 variables.
 ----
 
 Champ	|Description 
+----- | -----
 BPR	|Tiers
 FCY	|Site (correspond a CD_U2A)
 ACCDAT	|Date comptable

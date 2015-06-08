@@ -2,13 +2,14 @@ SINVOICE_M est une table donnant, pour chaque transaction effectuee dans un cent
 
 ---
 
-Periode : 1er janvier 2010 a Avril 2015.
+**Periode :** 1er janvier 2010 a Avril 2015.
 
-Nombre de centres de distribution concernes: 543
+**Nombre de centres de distribution concernes:** 543
 
 ---
 
-- Remarque:
+**Remarque:**
+
 SINVOICE_M est le "merge" (fusion) de SINVOICE et SINVOICE_V.
 SINVOICE et SINVOICE_V sont les donnees brutes transactionnelles, contenant des informations de nature differentes portant sur les memes transactions (correspondance sur la variable NUM).
 A noter que n'ont etes conservees que les variables informatives (cad prenant au moins 2 valeurs differentes sur l'ensemble de la table)

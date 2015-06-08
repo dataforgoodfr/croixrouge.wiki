@@ -3,6 +3,7 @@ SINVOICE_M est une table donnant, pour chaque transaction effectuee dans un cent
 ---
 
 Periode : 1er janvier 2010 a Avril 2015.
+
 Nombre de centres de distribution concernes: 543
 
 ---

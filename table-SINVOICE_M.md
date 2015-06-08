@@ -1,8 +1,12 @@
 SINVOICE_M est une table donnant, pour chaque transaction effectuee dans un centre de distribution, des informations sur le type de produit distribue, le beneficiaire de la transaction (origine, situation professionnelle, statut familial...) et d'autres caracteristiques.
+
 ---
+
 Periode : 1er janvier 2010 a Avril 2015
 Nombre de centres de distribution concernes: 543
+
 ---
+
 - Remarque:
 SINVOICE_M est le "merge" (fusion) de SINVOICE et SINVOICE_V.
 SINVOICE et SINVOICE_V sont les donnees brutes transactionnelles, contenant des informations de nature differentes portant sur les memes transactions (correspondance sur la variable NUM).

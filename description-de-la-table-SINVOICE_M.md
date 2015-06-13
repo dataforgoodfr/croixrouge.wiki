@@ -22,20 +22,20 @@ A noter que n'ont etes conservees que les variables informatives (cad prenant au
 Champ	|Description
 ---- | ----
 NUM|	Numéro de pièce
-BPR|	Tiers
+BPR|	Tiers (identifiant du beneficiaire)
 FCY|	Site (code U2A)
-ACCDAT|	Date comptable
-ACCNUM|	Numéro interne
-BPRPAY|	Tiers Payeur
-VAC|Régime TVA
-STA|	Etat
-AMTATI|	Montant TTC
+ACCDAT|	Date comptable 
+ACCNUM|	Numéro interne de la transaction (ID unique pour chaque ligne). ~inutile
+BPRPAY|	Tiers Payeur (presque toujours egal a BPR ~ inutile ?)
+VAC|Régime TVA (presque toujours vide ~ inutile)
+STA|	Etat (3 ou 1. presque toujours egal a 3 ~inutile)
+AMTATI|	Montant TTC de la transaction
 VATDAT|	Date taxe sur avoir
 NBRTAX|	Nombre taxes
-TAX|	Taxes
-BPAINV|	Adresse
-STARPT|	Impression
-CREDAT|	Date création
+TAX|	Taxes (FR004 ou " " ~ inutile)
+BPAINV|	Adresse (presque toujours egal a A01 ~ inutile)
+STARPT|	Impression (1 ou 2. signification pas claire ~ inutile)
+CREDAT|	Date création (presque toujours egal a a$CREDAT. ~ inutile)
 CREUSR|	Auteur création
 YRESTEAV|	Reste à vivre
 YNBR|	Nre membres foyer

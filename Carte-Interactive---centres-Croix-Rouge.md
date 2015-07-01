@@ -1,9 +1,9 @@
-### Carte Interactive - Centres croix Rouge
+# Carte Interactive - Centres croix Rouge
 
 Consultable sur internet a ce lien: https://selimr.shinyapps.io/U2A_VIZ
 
 ## Motivation:
-** proposer un outil permettant a un acteur local de la croix rouge d'obtenir rapidement des informations sur:
+*** proposer un outil permettant a un acteur local de la croix rouge d'obtenir rapidement des informations sur:
 - son stock
 - la prediction de son besoin par type de produit
 - Les denrees mises a disposition par les supermarches / grandes surfaces avoisinantes
